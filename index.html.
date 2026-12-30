@@ -4,11 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=412, height=936, initial-scale=1.0">
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       width: 412px;
       height: 936px;
@@ -41,7 +37,6 @@
 <body>
   <div id="reloj">00:00:00</div>
   <div id="mensaje">Probando Url en pantalla completa y a tiempo real</div>
-
   <script>
     function actualizarReloj() {
       const ahora = new Date();
